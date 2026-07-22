@@ -20,6 +20,8 @@
     <img src="https://img.shields.io/badge/LeetCode-Solve-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
   </a>
   &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=Nitya-11&style=for-the-badge&color=2c8ebb&label=Profile+Views"/>
+  <a href="https://github.com/Nitya-11">
+    <img src="https://komarev.com/ghpvc/?username=Nitya-11&style=for-the-badge&color=2c8ebb&label=Profile+Views"/>
+  </a>
 </p>
 </div>
